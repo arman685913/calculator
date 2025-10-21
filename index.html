@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- DaisyUI + Tailwind -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Calculator</title>
+</head>
+<body class="max-w-md mx-auto p-5 bg-slate-200 rounded-lg">
+  <header class="flex flex-col w-full mb-10">
+    <input id="display" class="focus:outline-none border-2 border-gray-400 bg-white border-b-0 rounded-t-xl h-20 text-right p-3 text-xl font-semibold" type="text" readonly>
+    <input id="result" value="0" class="border-gray-400 bg-white border-2 focus:outline-none rounded-b-xl h-12 text-right p-2 text-2xl font-semibold" type="text" readonly>
+  </header>
+
+  <main class="grid grid-cols-4 gap-2">
+    <!-- Row 1 -->
+    <ol id="btnHistory" class="col-span-2 mx-4 p-1 rounded-xl text-center overflow-y-auto max-h-14 bg-white">
+
+    </ol>
+    <button id="btn-ac" class="text-xl cursor-pointer shadow-md hover:bg-red-100 hover:text-black font-semibold bg-red-400 text-white rounded-full p-4">AC</button>
+    <button id="btnPercent" class="text-xl cursor-pointer shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">%</button>
+
+    <!-- Row 2 -->
+    <button id="btn-half" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4"><i><small>1/2</small></i></button>
+    <button id="btn-square" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4"><i>x<sup>2</sup></i></button>
+    <button id="btn-root" class=" cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4"><i>x<sub>2</sub></i></button>
+    <button id="btn-add" class="cursor-pointer text-2xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">+</button>
+
+    <!-- Row 3 -->
+    <button id="btn-1" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">1</button>
+    <button id="btn-2" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">2</button>
+    <button id="btn-3" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">3</button>
+    <button id="btn-sub" class="cursor-pointer text-2xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">-</button>
+
+    <!-- Row 4 -->
+    <button id="btn-4" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">4</button>
+    <button id="btn-5" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">5</button>
+    <button id="btn-6" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">6</button>
+    <button id="btn-mul" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">*</button>
+
+    <!-- Row 5 -->
+    <button id="btn-7" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">7</button>
+    <button id="btn-8" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">8</button>
+    <button id="btn-9" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">9</button>
+    <button id="btn-div" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">/</button>
+
+    <!-- Row 6 -->
+    <button id="btn-0" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">0</button>
+    <button id="btn-dot" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4">.</button>
+    <button id="btn-back" class="cursor-pointer text-xl shadow-md hover:bg-red-100 font-semibold bg-white rounded-full p-4 flex justify-center items-center">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9.75 14.25 12m0 0 2.25 2.25M14.25 12l2.25-2.25M14.25 12 12 14.25m-2.58 4.92-6.374-6.375a1.125 1.125 0 0 1 0-1.59L9.42 4.83c.21-.211.497-.33.795-.33H19.5a2.25 2.25 0 0 1 2.25 2.25v10.5a2.25 2.25 0 0 1-2.25 2.25h-9.284c-.298 0-.585-.119-.795-.33Z" />
+      </svg>
+    </button>
+    <button id="btn-equal" class="text-2xl cursor-pointer shadow-md hover:bg-gray-300 hover:text-black font-semibold bg-green-400 text-white rounded-full p-4">=</button>
+  </main>
+  <!--  -->
+  <script src="addiBtn.js"></script>
+  <script src="main.js"></script>
+  <script src="function.js"></script>
+</body>
+</html>
